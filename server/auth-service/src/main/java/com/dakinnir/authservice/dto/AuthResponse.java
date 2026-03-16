@@ -1,4 +1,4 @@
-package com.dakinnir.authservice.dao;
+package com.dakinnir.authservice.dto;
 
 import lombok.Builder;
 import lombok.Data;

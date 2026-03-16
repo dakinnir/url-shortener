@@ -1,8 +1,8 @@
 package com.dakinnir.authservice.service;
 
-import com.dakinnir.authservice.dao.AuthResponse;
-import com.dakinnir.authservice.dao.LoginRequest;
-import com.dakinnir.authservice.dao.RegisterRequest;
+import com.dakinnir.authservice.dto.AuthResponse;
+import com.dakinnir.authservice.dto.LoginRequest;
+import com.dakinnir.authservice.dto.RegisterRequest;
 import com.dakinnir.authservice.exception.EmailAlreadyExistsException;
 import com.dakinnir.authservice.exception.InvalidEmailPasswordException;
 import com.dakinnir.authservice.exception.UserNotFoundException;
@@ -65,7 +65,6 @@ public class AuthService {
         } catch (BadCredentialsException e) {
             throw new InvalidEmailPasswordException("Invalid email or password");
         }
-
 
         // Generate a JWT token (this is just a placeholder, implement your JWT logic here)
         String generatedToken = jwtService.generateToken(foundUser);

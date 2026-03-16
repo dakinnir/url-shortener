@@ -1,4 +1,4 @@
-package com.dakinnir.authservice.dao;
+package com.dakinnir.authservice.dto;
 
 import lombok.*;
 
@@ -9,6 +9,5 @@ import lombok.*;
 public class LoginRequest {
     @NonNull
     private String email;
-    @NonNull
-    private String password;
+    @NonNull private String password;
 }

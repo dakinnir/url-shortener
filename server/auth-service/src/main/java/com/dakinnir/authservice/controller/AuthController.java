@@ -1,8 +1,8 @@
 package com.dakinnir.authservice.controller;
 
-import com.dakinnir.authservice.dao.AuthResponse;
-import com.dakinnir.authservice.dao.LoginRequest;
-import com.dakinnir.authservice.dao.RegisterRequest;
+import com.dakinnir.authservice.dto.AuthResponse;
+import com.dakinnir.authservice.dto.LoginRequest;
+import com.dakinnir.authservice.dto.RegisterRequest;
 import com.dakinnir.authservice.service.AuthService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
