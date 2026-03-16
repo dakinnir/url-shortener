@@ -19,3 +19,4 @@ public class ShortCodeGenerator {
         return code.toString();
     }
 }
+
